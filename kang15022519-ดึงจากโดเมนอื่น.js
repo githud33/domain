@@ -40,7 +40,7 @@ var subDomain = "https://cdn.jsdelivr.net/gh/kang1502/subtitle@main/";
 var video = document.getElementById("main-video");
 
 // วิ่งไปหาแท็กที่มี id="m3" หรือ id="mk" หรือ id="tx" ทั้งหมดมาลูปเพื่อลบออก
-document.querySelectorAll("#mp, #mk, #ru, #tx").forEach(function(mediaSource) {
+document.querySelectorAll(".mp, #mp, #mk, #ru, #tx").forEach(function(mediaSource) {
     mediaSource.remove();
 });
 
