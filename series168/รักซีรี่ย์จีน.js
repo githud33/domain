@@ -4,7 +4,7 @@
 // แท็ก class="s1" (https://series-168.com)
 // https://cdn.meeplayer.com/files/+++/playerlist.m3u8
 (function() {
-    var myDomain = "https://meeplayer.com/hls/";
+    var myDomain = "https://meeplayer.com/hlsr2/";
    // var myDomain = "https://cdn.meeplayer.com/files/";
     var playlistFile = "master";
   //  var playlistFile = "playerlist.m3u8";
