@@ -57,8 +57,8 @@ var subDomain = "https://cdn.jsdelivr.net/gh/kang1502/subtitle@main/";
 (function() {
     var config = {
         old: "https://raw.githubusercontent.com/kang1502/subtitle/refs/heads/main/",
-        new: "https://cdn.jsdelivr.net/gh/kang1502/subtitle@main/"
-    //    new: "https://kang1502.github.io/subtitle/"        
+     //   new: "https://cdn.jsdelivr.net/gh/kang1502/subtitle@main/"
+        new: "https://kang1502.github.io/subtitle/"        
     };
 
     function convertSubtitle(url) {
