@@ -1,7 +1,7 @@
-// แท็ก class="s1" (https://รักซีรี่ย์จีน.com)
+// แท็ก class="s1"  (https://รักซีรี่ย์จีน.com)
 // https://meeplayer.com/hls/+++/master
 // https://meeplayer.com/hlsr2/+++/master
-// แท็ก class="s1" (https://series-168.com)
+// แท็ก class="s1"  (https://series-168.com)
 // https://cdn.meeplayer.com/files/+++/playerlist.m3u8
 (function() {
     var myDomain = "https://meeplayer.com/hlsr2/";
