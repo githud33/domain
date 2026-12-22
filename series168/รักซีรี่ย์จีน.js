@@ -35,7 +35,7 @@
 var video = document.getElementById("main-video");
 
 // วิ่งไปหาแท็กที่มี id="m3" หรือ id="mk" หรือ id="tx" ทั้งหมดมาลูปเพื่อลบออก
-document.querySelectorAll(".s2, .mp, #mp, #m3, #mk, #ru, #tx").forEach(function(mediaSource) {
+document.querySelectorAll(".s2, .mp, #mp, #m300, #mk, #ru, #tx").forEach(function(mediaSource) {
     mediaSource.remove();
 });
 
